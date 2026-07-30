@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ngc-7023-photometry"
+version = "1.0.0"
+description = "A reproducible broadband-photometry analysis of Extended Red Emission in NGC 7023."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Vincent van der Velpen" },
+  { name = "Ilias Ruiten" },
+  { name = "Justine Wijdeveld" },
+]
+dependencies = [
+  "astropy>=7.0,<8",
+  "matplotlib>=3.9,<4",
+  "numpy>=2.0,<3",
+  "photutils>=2.0,<3",
+]
+
+[project.scripts]
+ngc7023-photometry = "ngc7023_photometry.__main__:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3,<9",
+  "ruff>=0.12,<1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ngc7023_photometry"]
+
+[tool.hatch.build.targets.sdist]
+exclude = [
+  "/data/example/*.fits",
+  "/media/*.mp4",
+  "/poster/iris-nebula-poster.png",
+  "/results/*.png",
+]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

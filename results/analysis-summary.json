@@ -1,0 +1,106 @@
+{
+  "pixel_scale_arcsec": 0.4310157882516833,
+  "science_region_shape": [
+    536,
+    858
+  ],
+  "calibrations": {
+    "g": {
+      "band": "g",
+      "exposure_seconds": 60.0,
+      "zero_point": 20.768366785973303,
+      "zero_point_standard_error": 0.042904049939991744,
+      "background_mean": 276.34592907091485,
+      "background_std": 1.1379112686196673,
+      "stars": [
+        {
+          "name": "UCAC4 791-034810",
+          "catalogue_magnitude": 15.128,
+          "aperture_flux": 10402.466953359195,
+          "background_mean": 275.2679095091643,
+          "background_std": 1.1575668511903994,
+          "zero_point": 20.72546273603331
+        },
+        {
+          "name": "IRAS 21023+6754",
+          "catalogue_magnitude": 16.3196,
+          "aperture_flux": 3756.8130578795826,
+          "background_mean": 277.42394863266543,
+          "background_std": 1.1182556860489354,
+          "zero_point": 20.811270835913295
+        }
+      ]
+    },
+    "r": {
+      "band": "r",
+      "exposure_seconds": 60.0,
+      "zero_point": 20.674299380088932,
+      "zero_point_standard_error": 0.1820220229542553,
+      "background_mean": 363.2488717227115,
+      "background_std": 1.2455329849478733,
+      "stars": [
+        {
+          "name": "UCAC4 791-034810",
+          "catalogue_magnitude": 13.7,
+          "aperture_flux": 31265.270700683643,
+          "background_mean": 363.02979817802526,
+          "background_std": 1.2219134465598012,
+          "zero_point": 20.49227735713468
+        },
+        {
+          "name": "IRAS 21023+6754",
+          "catalogue_magnitude": 15.5806,
+          "aperture_flux": 7734.634778859763,
+          "background_mean": 363.46794526739774,
+          "background_std": 1.2691525233359455,
+          "zero_point": 20.85632140304319
+        }
+      ]
+    },
+    "i": {
+      "band": "i",
+      "exposure_seconds": 60.0,
+      "zero_point": 19.86529571869842,
+      "zero_point_standard_error": 0.024974638239665836,
+      "background_mean": 137.3276939995672,
+      "background_std": 1.405106847756095,
+      "stars": [
+        {
+          "name": "UCAC4 791-034810",
+          "catalogue_magnitude": 12.768,
+          "aperture_flux": 42370.09064923329,
+          "background_mean": 137.07518712973888,
+          "background_std": 1.3328573383673623,
+          "zero_point": 19.890270356938085
+        },
+        {
+          "name": "IRAS 21023+6754",
+          "catalogue_magnitude": 15.02,
+          "aperture_flux": 5084.867990349689,
+          "background_mean": 137.58020086939555,
+          "background_std": 1.4773563571448278,
+          "zero_point": 19.840321080458754
+        }
+      ]
+    }
+  },
+  "profiles": {
+    "g-i": {
+      "central_star_reference": -0.24,
+      "median_filament_colour": 0.5114018594415324,
+      "minimum_filament_colour": -1.4917166214425066,
+      "maximum_filament_colour": 0.9888312135045254,
+      "fraction_above_central_star": 0.9538461538461539,
+      "valid_pixels": 130
+    },
+    "g-r": {
+      "central_star_reference": -1.14,
+      "median_filament_colour": 0.34493792644267884,
+      "minimum_filament_colour": -0.3421879737155251,
+      "maximum_filament_colour": 0.6473232727803406,
+      "fraction_above_central_star": 1.0,
+      "valid_pixels": 130
+    }
+  },
+  "uncertainty_note": "Pixel uncertainties combine local annulus noise with the standard error of the two-star zero point. Detector gain and read noise were unavailable, so this is not a complete instrumental uncertainty budget."
+}
